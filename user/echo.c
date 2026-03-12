@@ -1,3 +1,5 @@
+//作用：将命令行参数依次输出到标准输出，参数之间用空格分隔，最后换行
+
 #include "kernel/types.h"
 #include "kernel/stat.h"
 #include "user/user.h"
